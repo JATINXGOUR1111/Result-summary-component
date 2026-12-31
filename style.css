@@ -1,9 +1,9 @@
-@font-face {
-    font-family: "Hanken Grotesk";
-    src: url("./assets/fonts/HankenGrotesk-VariableFont_wght.ttf") format("truetype");
-    font-weight: 100 900;
-    font-display: swap;
-}
+/* Google Font */
+
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;700;800&display=swap');
+
+
+/* Reset CSS */
 
 * {
     margin: 0;
@@ -11,95 +11,138 @@
     box-sizing: border-box;
 }
 
+
+/* Body */
+
 body {
-    font-family: "Hanken Grotesk", sans-serif;
+    font-family: 'Hanken Grotesk', sans-serif;
     min-height: 100vh;
+
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 24px;
-    background-color: hsl(221, 100%, 96%);
-    padding: 24px;
+
+    background-color: #ffffff;
 }
+
+
+/* Main Card */
 
 .result-card {
     display: flex;
-    width: 736px;
-    max-width: calc(100vw - 48px);
+    width: 740px;
+    max-width: 100%;
+
     border-radius: 30px;
     background: white;
-    box-shadow: 10px 20px 50px hsla(241, 81%, 54%, 0.15);
+
+    box-shadow: 10px 20px 50px
+        hsla(241, 81%, 54%, 0.15);
+
     overflow: hidden;
 }
 
+
+/* LEFT SIDE : Result */
+
 .result {
     width: 50%;
+
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
-    padding: 38px 40px 46px;
+
+    padding: 38px;
+
     color: white;
+
     background: linear-gradient(
-        180deg,
-        hsl(252, 100%, 67%) 0%,
-        hsl(241, 81%, 54%) 100%
+        hsl(252, 100%, 67%),
+        hsl(241, 81%, 54%)
     );
+
     border-radius: 30px;
 }
 
-.result h1 {
+
+/* Your Result Heading */
+
+.result h2 {
     font-size: 24px;
     color: hsl(241, 100%, 89%);
 }
 
+
+/* Score Circle */
+
 .score-circle {
     width: 200px;
     height: 200px;
+
     border-radius: 50%;
+
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    margin: 30px 0 28px;
+
+    margin: 30px 0;
+
     background: linear-gradient(
-        180deg,
-        hsla(256, 72%, 46%, 1) 0%,
-        hsla(241, 72%, 46%, 0) 100%
+        hsla(256, 72%, 46%, 1),
+        hsla(241, 72%, 46%, 0)
     );
 }
 
-.score-circle .score {
+
+/* Score 76 */
+
+.score-circle h1 {
     font-size: 72px;
     font-weight: 800;
     line-height: 1;
 }
 
-.score-circle span {
-    margin-top: 8px;
+
+/* of 100 */
+
+.score-circle p {
     color: hsl(241, 100%, 89%);
     opacity: 0.7;
+    margin-top: 10px;
 }
+
+
+/* Great Heading */
 
 .result .great {
     color: white;
     font-size: 32px;
     margin-bottom: 15px;
-    font-weight: 700;
 }
+
+
+/* Description */
 
 .description {
     color: hsl(241, 100%, 89%);
     font-size: 18px;
     line-height: 1.4;
-    max-width: 240px;
+    max-width: 260px;
 }
+
+
+/* RIGHT SIDE : Summary */
 
 .summary {
     width: 50%;
     padding: 38px;
 }
+
+
+/* Summary Heading */
 
 .summary h2 {
     color: hsl(224, 30%, 27%);
@@ -107,15 +150,24 @@ body {
     margin-bottom: 25px;
 }
 
+
+/* Common Summary Row */
+
 .summary-item {
     display: flex;
     justify-content: space-between;
     align-items: center;
+
     padding: 16px;
+
     border-radius: 10px;
     margin-bottom: 16px;
+
     font-size: 18px;
 }
+
+
+/* Icon + Category Name */
 
 .category {
     display: flex;
@@ -123,13 +175,18 @@ body {
     gap: 12px;
 }
 
+
+/* Icon */
+
 .category img {
     width: 20px;
     height: 20px;
 }
 
-.summary-item dd {
-    margin: 0;
+
+/* Score */
+
+.summary-item p {
     color: hsla(224, 30%, 27%, 0.5);
 }
 
@@ -137,221 +194,66 @@ body {
     color: hsl(224, 30%, 27%);
 }
 
+
+/* Reaction Color */
+
 .reaction {
     color: hsl(0, 100%, 67%);
     background-color: hsla(0, 100%, 67%, 0.08);
 }
+
+
+/* Memory Color */
 
 .memory {
     color: hsl(39, 100%, 56%);
     background-color: hsla(39, 100%, 56%, 0.08);
 }
 
+
+/* Verbal Color */
+
 .verbal {
     color: hsl(166, 100%, 37%);
     background-color: hsla(166, 100%, 37%, 0.08);
 }
+
+
+/* Visual Color */
 
 .visual {
     color: hsl(234, 85%, 45%);
     background-color: hsla(234, 85%, 45%, 0.08);
 }
 
+
+/* Continue Button */
+
 .continue-btn {
     width: 100%;
     padding: 16px;
+
     border: none;
     border-radius: 50px;
-    margin-top: 24px;
+
+    margin-top: 20px;
+
     background: hsl(224, 30%, 27%);
     color: white;
+
     font-family: inherit;
     font-size: 18px;
     font-weight: 700;
+
     cursor: pointer;
-    transition: background 180ms ease, transform 180ms ease;
 }
 
-.continue-btn:hover,
-.continue-btn:focus-visible {
+
+/* Button Hover Effect */
+
+.continue-btn:hover {
     background: linear-gradient(
-        180deg,
-        hsl(252, 100%, 67%) 0%,
-        hsl(241, 81%, 54%) 100%
+        hsl(252, 100%, 67%),
+        hsl(241, 81%, 54%)
     );
-}
-
-.continue-btn:focus-visible,
-.attribution a:focus-visible {
-    outline: 3px solid hsl(234, 85%, 45%);
-    outline-offset: 3px;
-}
-
-.continue-btn:active {
-    transform: translateY(1px);
-}
-
-.attribution {
-    font-size: 11px;
-    text-align: center;
-    color: hsl(224, 30%, 27%);
-}
-
-.attribution a {
-    color: hsl(228, 45%, 44%);
-}
-
-@media (max-width: 640px) {
-    body {
-        justify-content: flex-start;
-        gap: 20px;
-        padding: 0 0 24px;
-        background: white;
-    }
-
-    .result-card {
-        width: 100%;
-        max-width: none;
-        flex-direction: column;
-        border-radius: 0 0 30px 30px;
-        box-shadow: none;
-    }
-
-    .result,
-    .summary {
-        width: 100%;
-    }
-
-    .result {
-        border-radius: 0 0 30px 30px;
-        padding: 24px 40px 38px;
-    }
-
-    .result h1,
-    .summary h2 {
-        font-size: 18px;
-    }
-
-    .score-circle {
-        width: 140px;
-        height: 140px;
-        margin: 22px 0 18px;
-    }
-
-    .score-circle .score {
-        font-size: 56px;
-    }
-
-    .result .great {
-        font-size: 24px;
-        margin-bottom: 8px;
-    }
-
-    .description {
-        max-width: 260px;
-        font-size: 16px;
-    }
-
-    .summary {
-        padding: 24px 30px 30px;
-    }
-
-    .summary h2 {
-        margin-bottom: 22px;
-    }
-
-    .summary-item {
-        margin-bottom: 16px;
-        font-size: 16px;
-    }
-
-    .continue-btn {
-        margin-top: 8px;
-    }
-}
-
-.continue-btn:focus-visible {
-    outline: 3px solid hsl(252, 100%, 67%);
-    outline-offset: 4px;
-}
-
-
-/* Footer */
-
-.attribution {
-    margin-top: 25px;
-    font-size: 12px;
-    text-align: center;
-}
-
-.attribution a {
-    color: hsl(228, 45%, 44%);
-}
-
-
-/* RESPONSIVE DESIGN : Mobile */
-
-@media (max-width: 600px) {
-
-    body {
-        justify-content: flex-start;
-    }
-
-    .result-card {
-        flex-direction: column;
-
-        width: 100%;
-
-        border-radius: 0;
-
-        box-shadow: none;
-    }
-
-    .result {
-        width: 100%;
-
-        padding: 25px 40px 40px;
-
-        border-radius: 0 0 30px 30px;
-    }
-
-    .result h2 {
-        font-size: 18px;
-    }
-
-    .score-circle {
-        width: 140px;
-        height: 140px;
-
-        margin: 24px 0;
-    }
-
-    .score-circle h1 {
-        font-size: 56px;
-    }
-
-    .result .great {
-        font-size: 24px;
-    }
-
-    .description {
-        font-size: 16px;
-    }
-
-    .summary {
-        width: 100%;
-        padding: 25px 30px 30px;
-    }
-
-    .summary h2 {
-        font-size: 18px;
-    }
-
-    .summary-item {
-        font-size: 16px;
-    }
-
-    .attribution {
-        margin: 15px;
-    }
 }

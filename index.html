@@ -2,76 +2,113 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
   <link rel="stylesheet" href="style.css">
-
+  
   <title>Frontend Mentor | Results summary component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
 </head>
 <body>
   <main class="result-card">
-    <section class="result" aria-labelledby="result-heading">
-      <h1 id="result-heading">Your Result</h1>
 
-      <div class="score-circle" aria-label="Overall score: 76 out of 100">
-        <strong class="score">76</strong>
-        <span>of 100</span>
-      </div>
+        <!-- LEFT SIDE : RESULT SECTION -->
 
-      <p class="great">Great</p>
+        <section class="result">
 
-      <p class="description">
-        You scored higher than 65% of the people who have taken these tests.
-      </p>
-    </section>
+            <h2>Your Result</h2>
 
-    <section class="summary" aria-labelledby="summary-heading">
-      <h2 id="summary-heading">Summary</h2>
+            <div class="score-circle">
+                <h1>76</h1>
+                <p>of 100</p>
+            </div>
 
-      <dl class="summary-list">
-        <div class="summary-item reaction">
-          <dt class="category">
-            <img src="./assets/images/icon-reaction.svg" alt="">
-            <span>Reaction</span>
-          </dt>
-          <dd><strong>80</strong> <span>/ 100</span></dd>
-        </div>
+            <h2 class="great">Great</h2>
 
-        <div class="summary-item memory">
-          <dt class="category">
-            <img src="./assets/images/icon-memory.svg" alt="">
-            <span>Memory</span>
-          </dt>
-          <dd><strong>92</strong> <span>/ 100</span></dd>
-        </div>
+            <p class="description">
+                You scored higher than 65% of
+                the people who have taken
+                these tests.
+            </p>
 
-        <div class="summary-item verbal">
-          <dt class="category">
-            <img src="./assets/images/icon-verbal.svg" alt="">
-            <span>Verbal</span>
-          </dt>
-          <dd><strong>61</strong> <span>/ 100</span></dd>
-        </div>
+        </section>
 
-        <div class="summary-item visual">
-          <dt class="category">
-            <img src="./assets/images/icon-visual.svg" alt="">
-            <span>Visual</span>
-          </dt>
-          <dd><strong>72</strong> <span>/ 100</span></dd>
-        </div>
-      </dl>
 
-      <button class="continue-btn" type="button">Continue</button>
-    </section>
-  </main>
+        <!-- RIGHT SIDE : SUMMARY SECTION -->
 
+        <section class="summary">
+
+            <h2>Summary</h2>
+
+            <div class="summary-item reaction">
+
+                <div class="category">
+                    <img src="./assets/images/icon-reaction.svg"
+                         alt="">
+
+                    <span>Reaction</span>
+                </div>
+
+                <p><strong>80</strong> / 100</p>
+
+            </div>
+
+            <div class="summary-item memory">
+
+                <div class="category">
+                    <img src="./assets/images/icon-memory.svg"
+                         alt="">
+
+                    <span>Memory</span>
+                </div>
+
+                <p><strong>92</strong> / 100</p>
+
+            </div>
+
+            <div class="summary-item verbal">
+
+                <div class="category">
+                    <img src="./assets/images/icon-verbal.svg"
+                         alt="">
+
+                    <span>Verbal</span>
+                </div>
+
+                <p><strong>61</strong> / 100</p>
+
+            </div>
+
+            <div class="summary-item visual">
+
+                <div class="category">
+                    <img src="./assets/images/icon-visual.svg"
+                         alt="">
+
+                    <span>Visual</span>
+                </div>
+
+                <p><strong>72</strong> / 100</p>
+
+            </div>
+
+            <button class="continue-btn">
+                Continue
+            </button>
+
+        </section>
+
+    </main>
+  
   <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
     Coded by <a href="#">Your Name Here</a>.
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
